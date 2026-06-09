@@ -68,6 +68,9 @@ Total Outcome
 The FOLD-O-MATIC project successfully demonstrated the design and implementation of an automated paper folding machine through multiple development sprints. The project provided practical experience in prototyping, mechanical systems, embedded programming, teamwork, and engineering problem-solving.
 
 
+Bill of Materials 
+
+
 
 
 
