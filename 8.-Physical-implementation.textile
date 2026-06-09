@@ -44,5 +44,31 @@ Enhanced overall durability of the prototype.
 
 
 
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/828a3398-8937-469a-b0f9-47cf01b866bb" />
+
+
+
+Final Prototype
+The final FOLD-O-MATIC prototype combined the conveyor belt, roller mechanism, base structure, ESP32 controller, relay module, and DC motors into a single automated system. The machine successfully transported paper, controlled motor operations, and demonstrated the intended paper folding process. The final prototype showcased the integration of mechanical design, electronics, and automation concepts learned throughout the Engineering Exploration course.
+
+Features:
+Automated paper movement.
+
+Roller-assisted folding mechanism.
+
+ESP32-based control system.
+
+Compact and functional design.
+
+Reliable operation and improved accuracy.
+
+
+
+Total Outcome
+The FOLD-O-MATIC project successfully demonstrated the design and implementation of an automated paper folding machine through multiple development sprints. The project provided practical experience in prototyping, mechanical systems, embedded programming, teamwork, and engineering problem-solving.
+
+
+
+
 
 
