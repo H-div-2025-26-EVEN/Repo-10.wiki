@@ -3,7 +3,7 @@
           
 
 
-Sprint 1 (Conveyor Belt)
+SPRINT 1(Conveyor Belt)
 In the first sprint, the team focused on developing the conveyor belt mechanism responsible for transporting paper through the machine. Different belt materials and motor arrangements were tested to achieve smooth paper movement without slippage. The prototype successfully demonstrated controlled paper feeding, forming the foundation of the folding system.
 
 Outcomes:
@@ -12,3 +12,20 @@ Developed a working paper transport mechanism.
 Tested motor-driven belt movement.
 
 Identified suitable belt material for paper handling.
+
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/a4cd0660-0f83-4bf2-837f-2acbd062e36f" />
+
+
+
+SPRINT 2 (Rollers)
+The second sprint focused on designing and integrating rollers into the system. The rollers were used to guide and press the paper during movement and folding operations. Various roller dimensions and placements were evaluated to ensure proper alignment and smooth paper flow.
+
+Outcomes:
+Improved paper guidance and stability.
+
+Reduced paper misalignment during operation.
+
+Enhanced feeding accuracy through roller integration.
+
+
+
