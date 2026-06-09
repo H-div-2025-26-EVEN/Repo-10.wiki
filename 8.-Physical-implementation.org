@@ -1,4 +1,5 @@
-<img width="540" height="370" alt="image" src="https://github.com/user-attachments/assets/e420896f-f485-446b-8a0d-8a1fde1177c5" />
+
+<img width="540" height="370" alt="image" src="https://github.com/user-attachments/assets/50a6cdef-5e4e-4e71-81f5-4aad178a47c9" />
            #+BEGIN_QUOTE
 
 #+END_QUOTE
