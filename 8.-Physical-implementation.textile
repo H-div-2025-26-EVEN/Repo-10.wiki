@@ -1,8 +1,8 @@
 
 <img width="540" height="370" alt="image" src="https://github.com/user-attachments/assets/50a6cdef-5e4e-4e71-81f5-4aad178a47c9" />
-           #+BEGIN_QUOTE
+          
 
-#+END_QUOTE
+
 Sprint 1 (Conveyor Belt)
 In the first sprint, the team focused on developing the conveyor belt mechanism responsible for transporting paper through the machine. Different belt materials and motor arrangements were tested to achieve smooth paper movement without slippage. The prototype successfully demonstrated controlled paper feeding, forming the foundation of the folding system.
 
