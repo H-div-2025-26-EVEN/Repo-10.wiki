@@ -1,11 +1,9 @@
 
-<img width="540" height="370" alt="image" src="https://github.com/user-attachments/assets/50a6cdef-5e4e-4e71-81f5-4aad178a47c9" />
-          
-
-
 SPRINT 1(Conveyor Belt)
 In the first sprint, the team focused on developing the conveyor belt mechanism responsible for transporting paper through the machine. Different belt materials and motor arrangements were tested to achieve smooth paper movement without slippage. The prototype successfully demonstrated controlled paper feeding, forming the foundation of the folding system.
 
+<img width="540" height="370" alt="image" src="https://github.com/user-attachments/assets/50a6cdef-5e4e-4e71-81f5-4aad178a47c9" />
+          
 Outcomes:
 Developed a working paper transport mechanism.
 
@@ -13,12 +11,12 @@ Tested motor-driven belt movement.
 
 Identified suitable belt material for paper handling.
 
-<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/a4cd0660-0f83-4bf2-837f-2acbd062e36f" />
-
 
 
 SPRINT 2 (Rollers)
 The second sprint focused on designing and integrating rollers into the system. The rollers were used to guide and press the paper during movement and folding operations. Various roller dimensions and placements were evaluated to ensure proper alignment and smooth paper flow.
+
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/a4cd0660-0f83-4bf2-837f-2acbd062e36f" />
 
 Outcomes:
 Improved paper guidance and stability.
@@ -28,12 +26,13 @@ Reduced paper misalignment during operation.
 Enhanced feeding accuracy through roller integration.
 
 
-<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/7295e0ca-0dbd-4509-9cdf-06dbb0861da6" />
-
-
 
 SPRINT 3 (Base Structure)
 In the third sprint, a sturdy base structure was designed and fabricated to support all mechanical and electronic components. The base provided stability for the conveyor belt, rollers, motors, and control system while maintaining proper alignment of the machine.
+
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/7295e0ca-0dbd-4509-9cdf-06dbb0861da6" />
+
+
 
 Outcomes:
 Created a stable platform for the system.
