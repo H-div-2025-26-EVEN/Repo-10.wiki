@@ -1,6 +1,4 @@
-Foldomatic Machine
-
-Resource Specifications 
+**Foldomatic Machine Resource Specifications **
 
 Introduction 
 
@@ -77,3 +75,5 @@ Conclusion
 •• Adapter selected based on power requirement
 
 •• System designed for stable operation
+
+
