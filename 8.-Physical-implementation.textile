@@ -28,4 +28,21 @@ Reduced paper misalignment during operation.
 Enhanced feeding accuracy through roller integration.
 
 
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/7295e0ca-0dbd-4509-9cdf-06dbb0861da6" />
+
+
+
+SPRINT 3 (Base Structure)
+In the third sprint, a sturdy base structure was designed and fabricated to support all mechanical and electronic components. The base provided stability for the conveyor belt, rollers, motors, and control system while maintaining proper alignment of the machine.
+
+Outcomes:
+Created a stable platform for the system.
+
+Improved component mounting and alignment.
+
+Enhanced overall durability of the prototype.
+
+
+
+
 
