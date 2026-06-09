@@ -1,0 +1,79 @@
+Foldomatic Machine
+
+Resource Specifications 
+
+Introduction 
+
+•• Automatic paper folding machine
+
+•• Uses conveyor + roller mechanism
+
+•• Requires proper motor and power selection
+
+
+Load Calculation 
+
+•• Paper weight ≈ 0.01 kg
+
+•• System load (with friction) ≈ 0.5 kg
+
+•
+
+•Force = m × g = 0.5 × 9.81 ≈ 5 N
+
+
+Torque Calculation 
+
+•Torque = Force × Radius
+
+•Radius = 0.02 m
+
+•T = 5 × 0.02 = 0.1 Nm
+
+With safety factor → 0.3Nm 
+
+Motor Selection 
+
+•• Required torque ≥ 0.3 Nm
+
+•• Selected: 12V DC Geared Motor
+
+•• Speed: 60 RPM
+
+•• Torque: ~1–3 Nm
+
+
+Power Calculation 
+
+•Power = Voltage × Current
+
+•P = 12 × 0.5 = 6W
+
+
+Adapter Selection 
+
+•• Required power ≈ 6W
+
+•• Selected: 12V, 2A Adapter (24W)
+
+•• Provides safety margin
+
+
+Components Used 
+
+•• DC Geared Motor (12V, 60 RPM)
+
+•• L298N Motor Driver
+
+•• ESP32
+
+•• 12V 2A Adapter
+
+
+Conclusion 
+
+•Motor selected based on torque calculation
+
+•• Adapter selected based on power requirement
+
+•• System designed for stable operation
